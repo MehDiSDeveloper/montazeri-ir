@@ -13,3 +13,6 @@ data/staticfiles/
 .idea/
 .vscode/
 data/geoip/
+
+# owner emergency guide and secrets: local only, never commit
+/OWNER-*
